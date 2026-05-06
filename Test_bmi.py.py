@@ -1,6 +1,6 @@
 import lab2.Lab2 as bmi
 
-def test_bmi_normal_weight(bmi):
+def test_bmi_normal_weight():
  height = 1.73
  weight = 57 
  result = bmi.cbmi(height,weight)
