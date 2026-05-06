@@ -35,7 +35,14 @@ def bubble_sort(arr, sorting_order):
                     arr_result = []
     else:
         arr_result = -1
+    if (n >= 10):
+        return (1)
 
+    if (n == 0):
+        return (0)
+    
+    if type(n) is str:
+        return(2)
     return arr_result
 
 def main():
