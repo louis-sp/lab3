@@ -20,6 +20,11 @@ def test_bmi_under_weight():
  result = bmi.cbmi(height,weight)
  assert result == -1
     
+
+
+
+
 test_bmi_over_weight()
 test_bmi_normal_weight()
 test_bmi_under_weight()
+
