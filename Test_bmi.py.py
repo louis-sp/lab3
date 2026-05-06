@@ -1,0 +1,25 @@
+import lab2.Lab2 as bmi
+
+def test_bmi_normal_weight(bmi):
+ height = 1.73
+ weight = 57 
+ result = bmi.cbmi(height,weight)
+ assert result == 0
+    
+def test_bmi_over_weight():
+    height = 1.73
+    weight = 80
+    result = bmi.cbmi(height,weight)
+    print (result)
+    assert result == 1
+
+    
+def test_bmi_under_weight():
+ height = 1.73
+ weight = 50
+ result = bmi.cbmi(height,weight)
+ assert result == -1
+    
+test_bmi_over_weight()
+test_bmi_normal_weight()
+test_bmi_under_weight()
