@@ -1,4 +1,4 @@
-import Lab3
+import Lab3 
 
 print("Test_Lab3")
 
@@ -28,3 +28,31 @@ def test_bubble_sort_invalid():
     result = Lab3.bubble_sort(input_arr, 3)
 
     assert (result == [])
+
+def test_bubble_sort_zero():
+    result = []
+    input_arr = []
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_DESCENDING)
+    assert( result == 0)
+    print(result)
+    
+    
+
+def test_bubble_sort_tenmore():
+    result = []
+    input_arr = [1,2,3,4,5,6,7,8,9,10,23,11,12]
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_DESCENDING)
+    assert (result == 1)
+    print (result)
+   
+def test_bubble_sort_notinteg():
+    result = []
+    input_arr = ["a","b","c"]
+    result = Lab3.bubble_sort(input_arr, Lab3.SORT_DESCENDING)
+    assert (result == 2)
+    print (result)
+
+
+test_bubble_sort_zero()
+test_bubble_sort_tenmore()
+test_bubble_sort_notinteg()
