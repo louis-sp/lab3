@@ -41,8 +41,9 @@ def bubble_sort(arr, sorting_order):
     if (n == 0):
         return (0)
     
-    if type(n) is str:
-        return(2)
+    if not all(isinstance(x, int) for x in arr):
+      return (2)
+
     return arr_result
 
 def main():
